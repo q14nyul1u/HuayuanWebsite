@@ -4,7 +4,9 @@ import Section from "~/components/Section.astro";
 import CourseScheduleSectionQiMeng from "~/components/CourseScheduleSectionQiMeng.astro";
 import GoogleMap from "~/components/GoogleMap.astro";
 import Hero from "~/components/Hero.astro";
+
 const mapEmbedUrl1 = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4682.335173245069!2d11.563741311849157!3d48.13494082874444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ddf58a6efecbf%3A0x231e8dda7838077!2sEvang.%20Familien-Bildungsst%C3%A4tte%20%22Elly%20Heuss-Knapp%22%20gemeinn%C3%BCtzige%20GmbH!5e0!3m2!1sde!2sde!4v1763903956502!5m2!1sde!2sde"
+const mapEmbedUrl2 = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5326.763543269358!2d11.61946713592937!3d48.122160585801915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ddf8cb24d1385%3A0x972070ff7fa80a38!2sSt%C3%A4dt.%20Ludwig-Thoma-Realschule!5e0!3m2!1sde!2sde!4v1776611213770!5m2!1sde!2sde"
 ---
 
 <Layout>
@@ -36,6 +38,31 @@ const mapEmbedUrl1 = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4682
 					embedUrl={mapEmbedUrl1}
 					height="400"
 					title="MuenchenMitteQiMeng"
+				/>
+			</div>
+		</Hero>
+		<Hero>
+			<div slot="hero-content-right" class="text-center prose max-w-none order-2">
+				<h3 slot="heading-title" class="font-black text-brand-blue h3 !my-4">主校区 München Ost</h3>
+				<div slot="heading-content">
+					<p>
+						<b>教学地址:</b> Fehwiesenstraße 118, 81673 München (慕尼黑)
+					</p>
+
+					<p>
+						<b>公共交通:</b>乘坐地铁到 <i>Innsbrucker Ring</i> 站, 下车步行6分钟
+					</p>
+
+					<p>
+						<b>停车位:</b> 学校有免费停车位
+					</p>
+				</div>
+			</div>
+			<div slot="hero-content-right">
+				<GoogleMap
+					embedUrl={mapEmbedUrl2}
+					height="400"
+					title="MuenchenOst"
 				/>
 			</div>
 		</Hero>

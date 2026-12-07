@@ -1,19 +1,19 @@
 ---
 import CourseDropdown from "./CourseDropdown.astro";
-import ScheduledTableAutumnSaturday from "./ScheduledTableAutumnSaturday.astro";
-import ScheduledTableSpringSaturday from "./ScheduledTableSpringSaturday.astro";
+import ScheduledTableAutumnYuwen from "./ScheduledTableAutumnYuwen.astro";
+import ScheduledTableSpringYuwen from "./ScheduledTableSpringYuwen.astro";
 
 // Dropdown-Konfigurationen
 const autumnCourses = [
     {
         id: "xueqian-autumn",
         label: "学前班",
-        component: ScheduledTableAutumnSaturday
+        component: ScheduledTableAutumnYuwen
     },
     {
         id: "yuwen-autumn",
         label: "中文班",
-        component: ScheduledTableAutumnSaturday
+        component: ScheduledTableAutumnYuwen
     }
 ];
 
@@ -21,12 +21,12 @@ const springCourses = [
     {
         id: "xueqian-spring",
         label: "学前班",
-        component: ScheduledTableSpringSaturday
+        component: ScheduledTableSpringYuwen
     },
     {
         id: "yuwen-spring",
         label: "中文班",
-        component: ScheduledTableSpringSaturday
+        component: ScheduledTableSpringYuwen
     }
 ];
 ---

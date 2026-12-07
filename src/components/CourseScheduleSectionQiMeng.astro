@@ -6,8 +6,10 @@ import ScheduledTableAutumnQinzi2 from "./ScheduledTableAutumnQinzi2.astro";
 import ScheduledTableAutumnQiMengXiao from "./ScheduledTableAutumnQiMengXiao.astro";
 import ScheduledTableSpringQinzi1 from "./ScheduledTableSpringQinzi1.astro";
 import ScheduledTableSpringQinzi2 from "./ScheduledTableSpringQinzi2.astro";
-import ScheduledTableSpringQiMengXiao from "./ScheduledTableSpringQiMengXiao.astro";
-import ScheduledTableSpringSaturday from "./ScheduledTableSpringSaturday.astro";
+import ScheduledTableSpringQiMengXiao1 from "./ScheduledTableSpringQiMengXiao1.astro";
+import ScheduledTableSpringQiMengXiao2 from "./ScheduledTableSpringQiMengXiao2.astro";
+import ScheduledTableSpringQiMengDa1 from "./ScheduledTableSpringQiMengDa1.astro";
+import ScheduledTableSpringQiMengDa2 from "./ScheduledTableSpringQiMengDa2.astro";
 
 // Dropdown-Konfigurationen
 const autumnCourses = [
@@ -41,18 +43,28 @@ const springCourses = [
 	},
 	{
 		id: "qinzi-spring-2",
-		label: "亲子大3班",
+		label: "亲子大2班",
 		component: ScheduledTableSpringQinzi2
 	}, 
     {
-		id: "qimengxiao-spring",
+		id: "qimengxiao1-spring",
 		label: "启蒙小1班",
-		component: ScheduledTableSpringQiMengXiao
+		component: ScheduledTableSpringQiMengXiao1
+	},
+	    {
+		id: "qimengxiao2-spring",
+		label: "启蒙小2班",
+		component: ScheduledTableSpringQiMengXiao2
 	},
     {
-		id: "qimengda-spring",
+		id: "qimengda1-spring",
 		label: "启蒙大1班",
-		component: ScheduledTableSpringSaturday
+		component: ScheduledTableSpringQiMengDa1
+	},
+	    {
+		id: "qimengda2-spring",
+		label: "启蒙大2班",
+		component: ScheduledTableSpringQiMengDa2
 	}
 ];
 
@@ -60,15 +72,6 @@ const springCourses = [
 ---
 
 <div class="course-schedule-grid grid gap-8 w-full items-start">
-        <!-- <CourseDropdown
-        titlePart1="2026春季"
-        titlePart2="学期课程表"
-        titlePart1Color="#5eab7e"
-        titlePart2Color="#2980b9"
-        courses={springCourses}
-        uniqueId="spring-qimeng"
-    /> -->
-
     <CourseDropdown
         titlePart1="2026 秋季"
         titlePart2="学期课程表"
@@ -76,7 +79,15 @@ const springCourses = [
         titlePart2Color="#2980b9"
         courses={autumnCourses}
         uniqueId="autumn-qimeng"
-    />
+    />    
+	<CourseDropdown
+        titlePart1="2027春季"
+        titlePart2="学期课程表"
+        titlePart1Color="#5eab7e"
+        titlePart2Color="#2980b9"
+        courses={springCourses}
+        uniqueId="spring-qimeng"
+	/>
 
 </div>
 
@@ -87,7 +98,7 @@ const springCourses = [
     }
     @media (min-width: 1024px) {
         .course-schedule-grid {
-            grid-template-columns: repeat(1, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
         }
     }
 </style>

@@ -1,5 +1,5 @@
 ---
-// ScheduledTableSpringHuiBen.astro
+// ScheduledTableSpringQiMengXiao1.astro
 interface Props {
     paddingTop?: string;
 }
@@ -21,13 +21,33 @@ const {paddingTop = "pt-0"} = Astro.props;
         </thead>
         <tbody>
 
-        <!-- 5月 -->
+        <!-- 3月 -->
+        <tr class="bg-gray-50">
+            <td class="border border-gray-300 px-6 py-4 font-medium text-lg">
+                3月
+            </td>
+            <td class="border border-gray-300 px-6 py-4 text-center">
+                06, 13
+            </td>
+        </tr>
+
+        <!-- 4月 -->
         <tr>
+            <td class="border border-gray-300 px-6 py-4 font-medium text-lg">
+                4月
+            </td>
+            <td class="border border-gray-300 px-6 py-4 text-center">
+                10, 17, 24
+            </td>
+        </tr>
+
+        <!-- 5月 -->
+        <tr class="bg-gray-50">
             <td class="border border-gray-300 px-6 py-4 font-medium text-lg">
                 5月
             </td>
             <td class="border border-gray-300 px-6 py-4 text-center">
-                08, 22
+               08
             </td>
         </tr>
 
@@ -37,7 +57,17 @@ const {paddingTop = "pt-0"} = Astro.props;
                 6月
             </td>
             <td class="border border-gray-300 px-6 py-4 text-center">
-                12, 19, 26
+               05, 12, 19, 26
+            </td>
+        </tr>
+
+        <!-- 7月 -->
+        <tr class="bg-gray-50">
+            <td class="border border-gray-300 px-6 py-4 font-medium text-lg">
+                7月
+            </td>
+            <td class="border border-gray-300 px-6 py-4 text-center">
+               03, 10, 17, 24
             </td>
         </tr>
         </tbody>
